@@ -18,4 +18,3 @@ In the event that you are unable to connect your Netgear wifi range extender or 
 You can open your browser and type the local web address [Mywifiext](https://www.my-wifiext.net/) in the address bar and go to the Netgear wifi range extender setup page. Login with the default credentials and you will be taken to the setup page. Follow the instructions there to setup or change the settings required. Make your account if you haven’t already created it, register your extender and click finish. With this you are done with your setup and you can now move the extender to another good location.
 
 
-https://www.my-wifiext.net/
