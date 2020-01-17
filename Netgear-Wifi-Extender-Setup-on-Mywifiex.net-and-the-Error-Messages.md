@@ -1,0 +1,16 @@
+[Mywifiext.net](https://mywifiextnet-login.com/) is the official web site for Netgear wifi range extenders. The wifi range extender can be setup easily on the local site. This is not an ordinary web site like others that is why it may show error messages when you try to open it without connecting the wifi range extender. However, when the wifi range extender is connected well the local web site will take you to the login page where you can login with the default credentials or if you changed the credentials later you can login with the new credentials and go to the setup page of the Netgear wifi range extender.
+Wifi Range Extender
+The Netgear wifi range extenders are specially designed to boost the connectivity of the wifi and increase its range to reach those areas of the house or office where usually the wifi signals do not reach or are very feeble. This happens when the router is placed far from that area or there are obstacles in between the router and the device. In such cases the wifi range extender tends to catch the wifi signal of the main router and re-transmits it to those dead zones giving you whole house or office wifi connectivity. The [Mywifiext](https://mywifiextnet-login.com/) wifi range extender also increases the speed of the wifi and gives great 4k HD video quality streaming. The gaming experience is made better and surfing and browsing is made simple and fast. The Netgear Genie app adds to the list of features of the wifi range extender as you can manage all its settings from one single app. There is no need to change the network name as well as it picks up the same name of the home network so that there is no manual switching of the networks as you move around the house.
+Mywifiext.net Setup
+The Netgear wifi range extender can be setup via two simple methods. One is the manual method and the other is the WPS (Wifi Protected Setup). The manual setup requires you to go to the web browser and type the site link whereas the WPS setup automatically sets up the extender. Before you setup your wifi range extender you need to keep the extender close to the router so that maximum connectivity can take place while setting up. The web browser you are using should be updated to the latest version and the internet should be working properly. All these pre-requisites should be taken care of before proceeding for setting up your wifi range extender so that no error messages may come.
+These are the steps for setup –
+1.	Plug your extender and see that the power LED is switched on
+2.	Open your wifi device
+3.	Launch a web browser and type the web address [Mywifiext.net](https://mywifiextnet-login.com/)
+4.	You will be taken to the page
+5.	Create an account or login with the default credentials
+6.	After logging in you will be shown the setup page
+7.	Follow the instructions on the setup page to setup your extender
+8.	Finish the setup after saving the settings
+Errors and How to Avoid Them
+When you face errors on [Mywifiext](https://mywifiextnet-login.com/) you can reset your extender, place your extender close to the router, check your browser and extender’s firmware, check the internet connection and check all the wired connections of the extender and router. In case the error messages continue to show up then you can call the toll free number 1-855-777-7456.
