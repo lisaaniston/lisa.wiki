@@ -1,0 +1,16 @@
+Many times you do not get the range and connectivity that you need for your house or office by the router that you currently have. There appear dead zones in some areas of the house or office where the range of the wifi network is not able to reach properly. You might experience lag in connectivity or buffering in these areas. To eradicate these areas in your house or office you can get a [mywifiext](https://www.my-wifiext.net) wifi range extender which suits your requirement. There are various extenders available in the market, the Netgear EX 6200 AC 1200 is a dual band high speed wifi extender provides you with lot many features like MU-MIMO, 1200 Mbps speed, 5 Ethernet ports, additional external antennas and much more.
+Netgear Genie Setup
+The Netgear genie setup is very easy to follow and perform with the browser based method. First of all the extender must be connected with the computer with the help of the Ethernet cables. Check if the extender’s power LED is lighted up and connected well. The extender must be placed near to the router, it will be compatible to all the routers and you shouldn’t have any problems connecting with it. The browser Netgear genie setup should be used to connect the extender to an existing wifi network. Then the extender connects with the existing wifi network name (SSID) and shows _2Gext at the end of the network name for 2.4 GHz band and _5Gext at the end for 5 GHz band. You can look for the setup steps below for clear instructions –
+1.	When your extender is connected well and is ready to be setup, you must go to your web browser and open it
+2.	You will see that the browser will take you directly to the Netgear Genie page.
+3.	If it so happens that you are not directed to the Netgear Genie page automatically, then you can go to the address bar of the browser and type the site link
+4.	The site link is [mywifiext.net](https://www.my-wifiext.net) which is the local setup page of the Netgear extender
+5.	You will be shown the login page, enter the default credentials , username – admin and password – password, then press login
+6.	When you reach the setup page of the extender you will have to select the network that you need to extend
+7.	You can change the network name of your 2.4 GHz and 5 GHz network bands and save the settings
+8.	You will be instructed through the setup process on the page and you can easily setup your extender with the help of the Netgear Genie
+9.	When the extender setup is done the Netgear Genie will show you the extender networks
+10.	Apply the extender settings and complete the setup by clicking finish
+The Netgear EX 6200 wifi range extender is now fully configured and is ready to be placed at a different location. Move the extender and place it at a location where it receives best wifi signals indicated by the LED lights on the extender. The green LED shows great connectivity, amber LED indicates okay connectivity and a red LED shows there’s no wifi connectivity. When you find the best spot for your extender you can connect your wifi and smart devices with the extender and experience the boosted connectivity, fast speed internet and great wifi performance all over your home.
+Tags: [Mywifiext](https://www.my-wifiext.net), [Mywifiext.net](https://www.my-wifiext.net), [Mywifiext Local](https://www.my-wifiext.net)
+
