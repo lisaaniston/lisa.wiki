@@ -1,0 +1,15 @@
+The Netgear wifi range extender is a wonderful device that helps you to have an even and boosted wifi range all over the house in case your main router is not able to provide it. The Netgear extender can be setup through the site [mywifiext.net](https://www.my-wifiext.net/) or it can also be setup by pushing the WPS button on the extender and the router. However you may face some errors many times when you try to access the site and you may not be able to go to the setup page. There can be various reasons as to why you are unable to access the site. 
+Errors on [Mywifiext](https://www.my-wifiext.net/) and how to Solve them
+There can be errors on the site like you are not connected with the extender, your web browser does not support, you have network issues, the device is not located, connection issues etc. In one of the case you need to know that mywifiext local site and not an ordinary web site which can be accessed like other internet sites. It can only be accessed when the extender is powered on and connected with your computer with the help of Ethernet cables. You can see some of the points below to make sure you don’t get an error message while setting up the extender.
+•	You must place the range extender near the main router, probably in the same room for good connectivity
+•	Your web browser should be updated to the latest version
+•	Your internet should have working connectivity to install the extender
+•	Your extender’s firmware should be updated
+•	All the spellings entered should be correct
+•	Check the extender’s power LED, it should be lighted up
+•	If you are not able to access the site by its link you can enter the IP address 192.168.1.250
+•	In case of failure after all if the above resolved scenarios you can perform a factory reset of the extender by pressing and holding the reset button on the extender for few seconds
+•	You can assign a static IP for your computer
+•	Save the changed login credentials set for login
+Customer Support for Troubleshoot Issues
+If all the methods of avoiding error screens fails you can simply pickup your phone and dial the toll free number 1-855-394-0444 and you will immediately be connected to the tech team who will help you step by step through the steps until you see no more errors and your extender is configured properly. You can be assured of their dealings and have 100% client satisfaction from the team’s professional work and guidance. Setting up the wifi range extender is very easy and doesn’t require much but if you face any kind of error or issues you can straight away head to the phone and call the tech personals to assist you in any way regarding the Netgear wifi range extender. Whether is it the [mywifiext](https://www.my-wifiext.net/) access issue, browser issue, network problem, extender connection or sync problem, Netgear Genie setup issues, IP address not valid, extender not found, setting up a static IP for your computer, login issues, forgot password or any other issues not listed here, the team will always be there to help you 24x7. Once your issues are resolved and your extender configured, you can move it to a new location. 
